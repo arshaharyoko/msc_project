@@ -1,0 +1,6 @@
+READOUT_RHO = "readout_rho"
+READOUT_DETAIL = "readout_detail"
+READOUT_RHO_REAL = "readout_rho_real_only"
+GF_DROP = "gf_drop"
+GF_N = "gf_n"
+GF_RANDOM_DROP = "gf_random_drop"
