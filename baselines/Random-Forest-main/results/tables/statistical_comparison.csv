@@ -1,0 +1,4 @@
+target,comparison,paired_n,mean_absolute_error_difference_rf_minus_comparison,median_absolute_error_difference,paired_effect_size_mean_over_sd,wilcoxon_p,paired_permutation_p,interpretation_scope,wilcoxon_p_bh,paired_permutation_p_bh
+proliferation,random_forest_vs_dummy_mean,32,-0.4070625,-0.30400000000000005,-2.3031522746396016,7.246617407825787e-07,0.0002,same untouched RF test observations,2.173985222347736e-06,0.00030000000000000003
+proliferation,random_forest_vs_dummy_median,32,-0.3310625,0.0,-0.6996763813897349,0.02025448992410456,0.0006,same untouched RF test observations,0.02025448992410456,0.0006
+proliferation,random_forest_vs_ridge,32,-0.5189052977377712,-0.10159884530816819,-0.37258935292102563,2.3782626506964943e-05,0.0002,same untouched RF test observations,3.5673939760447414e-05,0.00030000000000000003

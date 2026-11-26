@@ -1,0 +1,13 @@
+metric,value
+record_count,165
+valid_modeling_records,157
+top_level_fields,5
+ingredient_variables,181
+raw_component_rows,4477
+unique_dataset_sources,100
+positive_proliferation_records,115
+negative_proliferation_records,50
+duplicate_sample_ids,0
+empty_formulations,8
+missing_component_concentrations,171
+nonfinite_numeric_values,0

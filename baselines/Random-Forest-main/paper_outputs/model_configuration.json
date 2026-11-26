@@ -1,0 +1,12 @@
+{
+  "proliferation": {
+    "model__n_estimators": 500,
+    "model__min_samples_split": 6,
+    "model__min_samples_leaf": 2,
+    "model__max_samples": null,
+    "model__max_features": 0.25,
+    "model__max_depth": null,
+    "model__criterion": "absolute_error",
+    "model__bootstrap": false
+  }
+}

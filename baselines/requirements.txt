@@ -1,0 +1,10 @@
+# Figure generation (make_figures_okabe_ito.py / .ipynb)
+# Tested with Python 3.13 and the versions in brackets.
+numpy>=1.24        # 2.5.3
+pandas>=2.0        # 3.0.5
+scipy>=1.10        # 1.18.1
+scikit-learn>=1.2  # 1.9.1
+matplotlib>=3.7    # 3.11.2
+# Notebook only
+nbformat>=5.9
+jupyter

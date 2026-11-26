@@ -1,0 +1,59 @@
+% =====================================================================
+% Figure environments for Section 3.3 (Baseline Comparison)
+% The panels carry only a bold letter. Every title, sample size and
+% test statistic that used to sit inside a panel now lives here.
+% Swap .png for .pdf in \includegraphics to use the vector versions.
+% =====================================================================
+
+% ---------------------------------------------------------------- Fig A
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_A_outcome_and_model_hierarchy.png}
+\caption{\textbf{Outcome balance, fold-wise instability and the model $R^2$ hierarchy.}
+(A)~Class balance across the 165-record corpus: 115 proliferative and 50 non-proliferative formulations (69.7\,\%~/~30.3\,\%). The dotted line marks a balanced 82.5/82.5 split.
+(B)~Fold-wise $R^2$ of the Random-Forest (RF) surrogate under grouped 5-fold cross-validation. Folds~1--4 reach 0.919--0.985; fold~5 (vermilion) collapses to 0.506. The dashed line marks the fold mean of 0.855 (SD 0.197).
+(C)~$R^2$ for every evaluated model: RF on the untouched test partition (0.984), RF cross-validated mean (0.855), RBF-SVR cross-validated (0.714), Ridge regression on the test partition, and mean and median dummy regressors ($-0.022$ and $-0.600$). The hatched Ridge bar is clipped at the axis floor of $-1.25$; its true value is $-8.285$.}
+\label{fig:outcome-hierarchy}
+\end{figure}
+
+% ---------------------------------------------------------------- Fig B
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_B_permutation_importance.png}
+\caption{\textbf{Random-Forest permutation importance and its pathway aggregation.}
+(A)~The 16 highest-ranked features, measured as the mean decrease in test-set $R^2$ over 30 permutation repeats on the untouched test partition ($n = 32$). Error bars show the SD across repeats. Colour marks the signalling pathway of each compound's primary documented target. These 16 features account for 93.8\,\% of total positive importance.
+(B)~Importance summed within each pathway class; labels give each class's share of the top-16 total. Pharmacological inhibitors from the synthetic negative records supply most of the RTK--MAPK total (PD98059 alone contributes 71\,\%) and all of the PI3K--Akt--mTOR total (LY294002, wortmannin, pictilisib and rapamycin). Permutation importance is associational and carries no causal meaning.}
+\label{fig:permutation-importance}
+\end{figure}
+
+% ---------------------------------------------------------------- Fig C
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_C_parity_residual_error.png}
+\caption{\textbf{Random-Forest error structure on the untouched test partition ($n = 32$).}
+(A)~Parity plot ($R^2 = 0.984$, RMSE $= 0.061$). Observed binary labels carry a small horizontal jitter (uniform, $\pm 0.035$, fixed seed) so overlapping points separate. The dashed diagonal marks perfect prediction; the dotted line marks the 0.5 decision threshold.
+(B)~Residuals ($y - \hat{y}$) against fitted values. The yellow band spans $\pm 1$\,SD of the residuals ($\pm 0.062$). Residuals cluster at the two label poles, as expected for a regressor fitted to a binary target.
+(C)~Distribution of absolute errors; the dashed line marks the mean absolute error (MAE $= 0.044$).}
+\label{fig:parity-residual}
+\end{figure}
+
+% ---------------------------------------------------------------- Fig D
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_D_svr_isotropy_and_compression.png}
+\caption{\textbf{RBF-SVR inverse design applies a near-isotropic update and leaves proteins untouched.}
+(A)~Relative concentration change for the 77 interior components of the 84-component Wu formulation; the optimizer drove the remaining seven to zero. The yellow band marks the interquartile range (IQR $= 0.052$) and the dashed line the median ($-0.216$). Of the interior components, 58.4\,\% fall within $\pm 0.05$ of the mean change ($-0.248$).
+(B)~Relative change by component modality, with every component overlaid as a point. Small molecules ($n = 70$) contract by $-0.270 \pm 0.103$ (mean $\pm$ SD); proteins ($n = 7$) stay near their original dose ($-0.034 \pm 0.061$). The difference is significant (two-sided Mann--Whitney $U = 488$, $p = 3.3 \times 10^{-9}$).
+(C)~Total formulation mass reduction on the Wu base for three optimization paradigms. RBF-SVR: 37\,653.28 to 32\,491.81\,mg\,$\cdot$\,L$^{-1}$ ($-13.7$\,\%). RF with NSGA-II: 15\,760.85 to 10\,082.09\,mg\,$\cdot$\,L$^{-1}$ ($-36.0$\,\%), computed over the 45 ingredients shared with the MVRRAE output only. MVRRAE + RGCN: 34\,619.28 to 34\,611.62\,mg\,$\cdot$\,L$^{-1}$ ($-0.02$\,\%), the cheapest feasible protein-floor recipe against the cleaned base. The three paradigms start from different base totals, so panel~C offers a descriptive comparison.}
+\label{fig:svr-isotropy}
+\end{figure}
+
+% ---------------------------------------------------------------- Fig E
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_E_cv_and_significance.png}
+\caption{\textbf{Cross-validated performance and paired significance tests.}
+(A)~Grouped 5-fold cross-validation performance, mean $\pm$ SD across outer folds. Random Forest: $R^2 = 0.855 \pm 0.197$, Pearson $r = 0.943 \pm 0.085$, Spearman $\rho = 0.820 \pm 0.043$. RBF-SVR: $R^2 = 0.714 \pm 0.170$, $r = 0.875 \pm 0.077$, $\rho = 0.775 \pm 0.045$. The two pipelines used independent fold assignments, so the bars compare cross-validation designs and not paired folds.
+(B)~Absolute paired effect size $|d|$ (mean over SD of the paired absolute-error difference) for Random Forest against each baseline on the untouched test partition ($n = 32$). Benjamini--Hochberg-adjusted Wilcoxon signed-rank $p$-values: Dummy-mean $p = 2.2 \times 10^{-6}$; Dummy-median $p = 0.020$; Ridge $p = 3.6 \times 10^{-5}$. The dashed line marks the conventional large-effect boundary ($|d| = 0.8$); only the Dummy-mean comparison exceeds it.}
+\label{fig:cv-significance}
+\end{figure}

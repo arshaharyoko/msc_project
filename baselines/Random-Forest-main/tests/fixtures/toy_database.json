@@ -1,0 +1,47 @@
+[
+  {
+    "product": "A",
+    "flag": "cell-a",
+    "source": "source-1",
+    "proliferation": 1,
+    "components": [
+      {
+        "component": "ingredient-a",
+        "concentration": 2.0,
+        "unit": "mg/L",
+        "component_source": "pubchem",
+        "component_vec": [0.0]
+      }
+    ]
+  },
+  {
+    "product": "B",
+    "flag": "cell-b",
+    "source": "source-2",
+    "proliferation": 0,
+    "components": [
+      {
+        "component": "ingredient-b",
+        "concentration": null,
+        "unit": "",
+        "component_source": "uniprot",
+        "component_vec": [1.0]
+      }
+    ]
+  },
+  {
+    "product": "C",
+    "flag": "cell-a",
+    "source": "source-1",
+    "proliferation": 1,
+    "components": [
+      {
+        "component": "ingredient-a",
+        "concentration": 3.0,
+        "unit": "mg/L",
+        "component_source": "pubchem",
+        "component_vec": [0.0]
+      }
+    ]
+  }
+]

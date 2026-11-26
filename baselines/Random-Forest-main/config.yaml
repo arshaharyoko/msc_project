@@ -1,0 +1,89 @@
+project:
+  random_state: 42
+  target: proliferation
+  target_unit: dimensionless binary label
+  desired_target: 1.0
+
+data:
+  group_field: source
+  exclude_empty_formulations: true
+  exclude_negative_concentrations: true
+  use_component_vectors: false
+  use_metadata_as_predictors: false
+
+split:
+  strategy: group_aware_replacement
+  test_fraction: 0.20
+  validation_fraction_of_remaining: 0.1875
+  audit_mvrrae_random_split: true
+
+model:
+  primary_selection_metric: neg_root_mean_squared_error
+  outer_folds: 5
+  inner_folds: 5
+  search_iterations: 18
+  n_jobs: 1
+  bootstrap_repetitions: 2000
+  permutation_repetitions: 30
+  search_space:
+    n_estimators: [300, 500, 800, 1000, 1500]
+    max_depth: [null, 5, 10, 15, 20, 30, 50]
+    min_samples_split: [2, 4, 6, 10, 15]
+    min_samples_leaf: [1, 2, 3, 5, 8, 10]
+    max_features: [1.0, sqrt, log2, 0.25, 0.5, 0.75]
+    bootstrap: [true, false]
+    max_samples: [null, 0.6, 0.8, 1.0]
+    criterion: [squared_error, absolute_error, friedman_mse]
+
+optimization:
+  algorithm: NSGA-II
+  base_formulations:
+    Kuo: "Kuo, H.H."
+    Sharma: "Sharma, A."
+    Wu: "Wu, X., Kang"
+  population_size: 200
+  generations: 500
+  crossover_probability: 0.9
+  mutation_probability: null
+  crossover_distribution_index: 15
+  mutation_distribution_index: 20
+  replicates: 10
+  seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  bound_basis: data-supported interpolation bounds
+  max_repair_fraction: 0.05
+  enforce_applicability_as_hard_constraint: true
+  applicability_quantile: 0.95
+  hypervolume_reference_normalized: [1.1, 1.1, 1.1]
+
+uncertainty:
+  tree_interval_lower_quantile: 0.025
+  tree_interval_upper_quantile: 0.975
+  flag_standard_deviation_quantile: 0.90
+
+robustness:
+  relative_perturbation_tolerance: 0.01
+  tolerance_basis: configurable assumption; no manufacturing tolerance was documented
+  perturbations_per_candidate: 200
+
+quick_test:
+  outer_folds: 2
+  inner_folds: 2
+  search_iterations: 3
+  bootstrap_repetitions: 100
+  permutation_repetitions: 5
+  n_estimators: [50, 100]
+  population_size: 32
+  generations: 12
+  replicates: 2
+  perturbations_per_candidate: 20
+
+full_run:
+  outer_folds: 5
+  inner_folds: 5
+  search_iterations: 12
+  bootstrap_repetitions: 1000
+  permutation_repetitions: 20
+  population_size: 64
+  generations: 75
+  replicates: 10
+  perturbations_per_candidate: 200

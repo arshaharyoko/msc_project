@@ -1,0 +1,36 @@
+{
+  "algorithm": "NSGA-II",
+  "base_formulations": {
+    "Kuo": "Kuo, H.H.",
+    "Sharma": "Sharma, A.",
+    "Wu": "Wu, X., Kang"
+  },
+  "population_size": 64,
+  "generations": 75,
+  "crossover_probability": 0.9,
+  "mutation_probability": null,
+  "crossover_distribution_index": 15,
+  "mutation_distribution_index": 20,
+  "replicates": 10,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "bound_basis": "data-supported interpolation bounds",
+  "max_repair_fraction": 0.05,
+  "enforce_applicability_as_hard_constraint": true,
+  "applicability_quantile": 0.95,
+  "hypervolume_reference_normalized": [
+    1.1,
+    1.1,
+    1.1
+  ]
+}

@@ -1,0 +1,900 @@
+{
+  "method": "RBF-SVR proliferation surrogate with bounded inverse design",
+  "database": "D:\\msc\\msc-project\\database_preprocessed.json",
+  "base_record_index": 15,
+  "base_product": "Serum-free medium (SFM) for UCMSCs",
+  "base_source": "Wu, X., Kang, H., Liu, X., Gao, J., Zhao, K., & Ma, Z. - 2016 - Serum and xeno-free, chemically defined, no-plate-coating-based culture system for mesenchymal stromal cells from the umbilical cord - DOI: 10.1111/cpr.12279",
+  "component_count": 84,
+  "desired_response": 1.0,
+  "original_predicted_response": 0.9501759585773492,
+  "optimized_predicted_response": 0.9493063066225845,
+  "original_total_concentration_mg_L": 37653.284000000014,
+  "optimized_total_concentration_mg_L": 32491.814939965436,
+  "total_concentration_change_fraction": -0.13707885506174114,
+  "original_objective": 1.6567205228328312,
+  "optimized_objective": 1.6083541887450323,
+  "objective_terms_at_optimum": {
+    "unweighted_outcome_loss": 0.052023764671192664,
+    "unweighted_anchor_loss": 0.043311743719507474,
+    "unweighted_sparsity_loss": 2.6098472433391233
+  },
+  "objective_weights": {
+    "outcome": 5.0,
+    "anchor": 1.0,
+    "sparsity": 0.5
+  },
+  "concentration_upper_multiplier": 4.0,
+  "solver": {
+    "algorithm": "multi-start L-BFGS-B",
+    "success": true,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "iterations_best_restart": 30,
+    "restarts": 4
+  },
+  "surrogate": {
+    "target": "proliferation treated as continuous 0/1 response",
+    "kernel": "rbf",
+    "selected_hyperparameters": {
+      "gamma": 0.1,
+      "epsilon": 0.05,
+      "C": 3.0
+    },
+    "group_cross_validation_metrics": {
+      "n_records": 157,
+      "n_groups": 138,
+      "cv_folds": 5,
+      "mae": 0.13328849114503694,
+      "rmse": 0.24899778599045977,
+      "r2": 0.714348509961404,
+      "roc_auc": 0.982803738317757,
+      "balanced_accuracy_at_0_5": 0.9392523364485981,
+      "final_search_best_cv_negative_mse": -0.04884359453241999,
+      "performance_estimation": "nested_stratified_group_cross_validation"
+    },
+    "feature_count": 1040,
+    "count_features_excluded": true
+  },
+  "interpretation_limit": "This is surrogate-based computational inverse design. Experimental validation is required; the database's synthetic negative records create a material domain-bias risk.",
+  "components": [
+    {
+      "component_index": 0,
+      "component": "C(C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 30.0,
+      "optimized_concentration_mg_L": 23.533442357926567,
+      "absolute_change_mg_L": -6.4665576420734325,
+      "relative_change": -0.21555192140244775
+    },
+    {
+      "component_index": 1,
+      "component": "C[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 25.0,
+      "optimized_concentration_mg_L": 19.57919737657419,
+      "absolute_change_mg_L": -5.420802623425811,
+      "relative_change": -0.21683210493703242
+    },
+    {
+      "component_index": 2,
+      "component": "C(C[C@@H](C(=O)O)N)CN=C(N)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 84.0,
+      "optimized_concentration_mg_L": 66.4669978237182,
+      "absolute_change_mg_L": -17.533002176281798,
+      "relative_change": -0.2087262163843071
+    },
+    {
+      "component_index": 3,
+      "component": "C([C@@H](C(=O)O)N)C(=O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 25.0,
+      "optimized_concentration_mg_L": 19.591488236595087,
+      "absolute_change_mg_L": -5.408511763404913,
+      "relative_change": -0.21634047053619654
+    },
+    {
+      "component_index": 4,
+      "component": "C([C@@H](C(=O)O)N)C(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 30.0,
+      "optimized_concentration_mg_L": 23.544970708251682,
+      "absolute_change_mg_L": -6.455029291748318,
+      "relative_change": -0.21516764305827726
+    },
+    {
+      "component_index": 5,
+      "component": "C([C@@H](C(=O)O)N)SSC[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 91.4,
+      "optimized_concentration_mg_L": 72.44696557195566,
+      "absolute_change_mg_L": -18.953034428044347,
+      "relative_change": -0.2073636151864808
+    },
+    {
+      "component_index": 6,
+      "component": "C(CC(=O)O)[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 75.0,
+      "optimized_concentration_mg_L": 59.23164011153074,
+      "absolute_change_mg_L": -15.768359888469263,
+      "relative_change": -0.2102447985129235
+    },
+    {
+      "component_index": 7,
+      "component": "C(CC(=O)N)[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 584.0,
+      "optimized_concentration_mg_L": 465.4516255362561,
+      "absolute_change_mg_L": -118.54837446374393,
+      "relative_change": -0.20299379188997246
+    },
+    {
+      "component_index": 8,
+      "component": "C1=C(NC=N1)C[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 42.0,
+      "optimized_concentration_mg_L": 33.12839649424907,
+      "absolute_change_mg_L": -8.871603505750933,
+      "relative_change": -0.21122865489883175
+    },
+    {
+      "component_index": 9,
+      "component": "CC[C@H](C)[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 105.0,
+      "optimized_concentration_mg_L": 83.07283029453073,
+      "absolute_change_mg_L": -21.927169705469268,
+      "relative_change": -0.2088301876711359
+    },
+    {
+      "component_index": 10,
+      "component": "CC(C)C[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 105.0,
+      "optimized_concentration_mg_L": 83.06282506928635,
+      "absolute_change_mg_L": -21.937174930713653,
+      "relative_change": -0.20892547553060623
+    },
+    {
+      "component_index": 11,
+      "component": "C(CCN)C[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 146.0,
+      "optimized_concentration_mg_L": 115.70843753440751,
+      "absolute_change_mg_L": -30.29156246559249,
+      "relative_change": -0.2074764552437842
+    },
+    {
+      "component_index": 12,
+      "component": "CSCC[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 30.0,
+      "optimized_concentration_mg_L": 23.576392963191843,
+      "absolute_change_mg_L": -6.423607036808157,
+      "relative_change": -0.2141202345602719
+    },
+    {
+      "component_index": 13,
+      "component": "C1=CC=C(C=C1)C[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 66.0,
+      "optimized_concentration_mg_L": 52.17495553896053,
+      "absolute_change_mg_L": -13.825044461039468,
+      "relative_change": -0.20947037062181012
+    },
+    {
+      "component_index": 14,
+      "component": "C1C[C@H](NC1)C(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 40.0,
+      "optimized_concentration_mg_L": 31.510654109679734,
+      "absolute_change_mg_L": -8.489345890320266,
+      "relative_change": -0.21223364725800664
+    },
+    {
+      "component_index": 15,
+      "component": "C([C@@H](C(=O)O)N)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 42.0,
+      "optimized_concentration_mg_L": 33.062935013315645,
+      "absolute_change_mg_L": -8.937064986684355,
+      "relative_change": -0.21278726158772274
+    },
+    {
+      "component_index": 16,
+      "component": "C[C@H]([C@@H](C(=O)O)N)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 95.0,
+      "optimized_concentration_mg_L": 75.07652821922078,
+      "absolute_change_mg_L": -19.923471780779224,
+      "relative_change": -0.20972075558714973
+    },
+    {
+      "component_index": 17,
+      "component": "C1=CC=C2C(=C1)C(=CN2)C[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 16.0,
+      "optimized_concentration_mg_L": 12.50088595507035,
+      "absolute_change_mg_L": -3.49911404492965,
+      "relative_change": -0.21869462780810311
+    },
+    {
+      "component_index": 18,
+      "component": "C1=CC(=CC=C1C[C@@H](C(=O)O)N)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 104.0,
+      "optimized_concentration_mg_L": 82.37066504933769,
+      "absolute_change_mg_L": -21.62933495066231,
+      "relative_change": -0.20797437452559914
+    },
+    {
+      "component_index": 19,
+      "component": "CC(C)[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 94.0,
+      "optimized_concentration_mg_L": 74.29648812364442,
+      "absolute_change_mg_L": -19.703511876355577,
+      "relative_change": -0.20961182847186785
+    },
+    {
+      "component_index": 20,
+      "component": "C1[C@H]2[C@@H]([C@@H](S1)CCCCC(=O)O)NC(=O)N2",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.013,
+      "optimized_concentration_mg_L": 0.0,
+      "absolute_change_mg_L": -0.013,
+      "relative_change": -1.0
+    },
+    {
+      "component_index": 21,
+      "component": "C[N+](C)(C)CCO.[Cl-]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4.0,
+      "optimized_concentration_mg_L": 2.9588626596936582,
+      "absolute_change_mg_L": -1.0411373403063418,
+      "relative_change": -0.26028433507658544
+    },
+    {
+      "component_index": 22,
+      "component": "CC(C)(CO)[C@H](C(=O)NCCC(=O)O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4.0,
+      "optimized_concentration_mg_L": 2.9710780961596406,
+      "absolute_change_mg_L": -1.0289219038403594,
+      "relative_change": -0.25723047596008985
+    },
+    {
+      "component_index": 23,
+      "component": "C1=CC(=CC=C1C(=O)N[C@@H](CCC(=O)O)C(=O)O)NCC2=CN=C3C(=N2)C(=O)NC(=N3)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4.0,
+      "optimized_concentration_mg_L": 2.981556856888837,
+      "absolute_change_mg_L": -1.018443143111163,
+      "relative_change": -0.2546107857777907
+    },
+    {
+      "component_index": 24,
+      "component": "C1(C(C(C(C(C1O)O)O)O)O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 7.2,
+      "optimized_concentration_mg_L": 5.509671222684095,
+      "absolute_change_mg_L": -1.690328777315905,
+      "relative_change": -0.23476788573832014
+    },
+    {
+      "component_index": 25,
+      "component": "C1=CC(=CN=C1)C(=O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4.0,
+      "optimized_concentration_mg_L": 2.964796765318252,
+      "absolute_change_mg_L": -1.035203234681748,
+      "relative_change": -0.258800808670437
+    },
+    {
+      "component_index": 26,
+      "component": "CC1=NC=C(C(=C1O)C=O)CO.Cl",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4.0,
+      "optimized_concentration_mg_L": 2.9627571302427795,
+      "absolute_change_mg_L": -1.0372428697572205,
+      "relative_change": -0.2593107174393051
+    },
+    {
+      "component_index": 27,
+      "component": "CC1=CC2=C(C=C1C)N(C3=NC(=O)NC(=O)C3=N2)C[C@@H]([C@@H]([C@@H](CO)O)O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.4,
+      "optimized_concentration_mg_L": 0.11578407096098739,
+      "absolute_change_mg_L": -0.2842159290390126,
+      "relative_change": -0.7105398225975315
+    },
+    {
+      "component_index": 28,
+      "component": "CC1=C(SC=[N+]1CC2=CN=C(N=C2N)C)CCO.Cl.[Cl-]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4.0,
+      "optimized_concentration_mg_L": 2.9730517439065585,
+      "absolute_change_mg_L": -1.0269482560934415,
+      "relative_change": -0.2567370640233604
+    },
+    {
+      "component_index": 29,
+      "component": "CC1=CC2=C(C=C1C)N(C=N2)[C@@H]3C([C@@H]([C@H](O3)CO)OP(=O)([O-])O[C@H](C)CNC(=O)CC[C@@]\\4([C@H]([C@@H]5[C@]6([C@@]([C@@H](C(=N6)/C(=C\\7/[C@@]([C@@H](C(=N7)/C=C\\8/C([C@@H](C(=N8)/C(=C4\\[N-]5)/C)CCC(=O)N)(C)C)CCC(=O)N)(C)CC(=O)N)/C)CCC(=O)N)(C)CC(=O)N)C)CC(=O)N)C)O.[C-]#N.[Co+3]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.013,
+      "optimized_concentration_mg_L": 0.0,
+      "absolute_change_mg_L": -0.013,
+      "relative_change": -1.0
+    },
+    {
+      "component_index": 30,
+      "component": "[Cl-].[Cl-].[Ca+2]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 165.0,
+      "optimized_concentration_mg_L": 130.29347184861103,
+      "absolute_change_mg_L": -34.706528151388966,
+      "relative_change": -0.21034259485690282
+    },
+    {
+      "component_index": 31,
+      "component": "[O-]S(=O)(=O)[O-].[Mg+2]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 97.67,
+      "optimized_concentration_mg_L": 77.35963514536805,
+      "absolute_change_mg_L": -20.310364854631956,
+      "relative_change": -0.20794885691237797
+    },
+    {
+      "component_index": 32,
+      "component": "[Cl-].[K+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 330.0,
+      "optimized_concentration_mg_L": 261.2927840825775,
+      "absolute_change_mg_L": -68.7072159174225,
+      "relative_change": -0.20820368459825
+    },
+    {
+      "component_index": 33,
+      "component": "[N+](=O)([O-])[O-].[K+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.076,
+      "optimized_concentration_mg_L": 0.0,
+      "absolute_change_mg_L": -0.076,
+      "relative_change": -1.0
+    },
+    {
+      "component_index": 34,
+      "component": "C(=O)(O)[O-].[Na+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 3024.0,
+      "optimized_concentration_mg_L": 2480.3545983111903,
+      "absolute_change_mg_L": -543.6454016888097,
+      "relative_change": -0.1797769185478868
+    },
+    {
+      "component_index": 35,
+      "component": "[Na+].[Cl-]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4505.0,
+      "optimized_concentration_mg_L": 3758.6584363290085,
+      "absolute_change_mg_L": -746.3415636709915,
+      "relative_change": -0.16566960347857745
+    },
+    {
+      "component_index": 36,
+      "component": "OP(=O)(O)[O-].[Na+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 125.0,
+      "optimized_concentration_mg_L": 98.87871478157912,
+      "absolute_change_mg_L": -26.12128521842088,
+      "relative_change": -0.20897028174736704
+    },
+    {
+      "component_index": 37,
+      "component": "[O-][Se](=O)[O-].[Na+].[Na+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.017,
+      "optimized_concentration_mg_L": 0.0,
+      "absolute_change_mg_L": -0.017,
+      "relative_change": -1.0
+    },
+    {
+      "component_index": 38,
+      "component": "C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4500.0,
+      "optimized_concentration_mg_L": 3777.267233475694,
+      "absolute_change_mg_L": -722.732766524306,
+      "relative_change": -0.1606072814498458
+    },
+    {
+      "component_index": 39,
+      "component": "C1CN(CCN1CCO)CCS(=O)(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 5958.0,
+      "optimized_concentration_mg_L": 5107.144099826973,
+      "absolute_change_mg_L": -850.8559001730273,
+      "relative_change": -0.14280897955237115
+    },
+    {
+      "component_index": 40,
+      "component": "C1=CC=C2C(=C1)C(OS2(=O)=O)(C3=CC=C(C=C3)O)C4=CC=C(C=C4)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 15.0,
+      "optimized_concentration_mg_L": 11.726986679558703,
+      "absolute_change_mg_L": -3.2730133204412972,
+      "relative_change": -0.2182008880294198
+    },
+    {
+      "component_index": 41,
+      "component": "CC(=O)C(=O)[O-].[Na+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 110.0,
+      "optimized_concentration_mg_L": 86.87594904393836,
+      "absolute_change_mg_L": -23.124050956061637,
+      "relative_change": -0.2102186450551058
+    },
+    {
+      "component_index": 42,
+      "component": "C(CC(=O)N)[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 730.6,
+      "optimized_concentration_mg_L": 583.3563737522153,
+      "absolute_change_mg_L": -147.24362624778473,
+      "relative_change": -0.20153794996959312
+    },
+    {
+      "component_index": 43,
+      "component": "C(=O)(O)[O-].[Na+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 3024.0,
+      "optimized_concentration_mg_L": 2480.3547826441604,
+      "absolute_change_mg_L": -543.6452173558396,
+      "relative_change": -0.17977685759121678
+    },
+    {
+      "component_index": 44,
+      "component": "P01308",
+      "component_source": "uniprot",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 10.0,
+      "optimized_concentration_mg_L": 9.979406963031051,
+      "absolute_change_mg_L": -0.020593036968948653,
+      "relative_change": -0.0020593036968948653
+    },
+    {
+      "component_index": 45,
+      "component": "P02787",
+      "component_source": "uniprot",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 10.0,
+      "optimized_concentration_mg_L": 9.968434209431877,
+      "absolute_change_mg_L": -0.031565790568123475,
+      "relative_change": -0.0031565790568123474
+    },
+    {
+      "component_index": 46,
+      "component": "P02768",
+      "component_source": "uniprot",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 4000.0,
+      "optimized_concentration_mg_L": 3997.2545875452356,
+      "absolute_change_mg_L": -2.7454124547643914,
+      "relative_change": -0.0006863531136910979
+    },
+    {
+      "component_index": 47,
+      "component": "CCCCC/C=C\\C/C=C\\C/C=C\\C/C=C\\CCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.2,
+      "optimized_concentration_mg_L": 0.0,
+      "absolute_change_mg_L": -0.2,
+      "relative_change": -1.0
+    },
+    {
+      "component_index": 48,
+      "component": "C[C@H](CCCC(C)C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 22.0,
+      "optimized_concentration_mg_L": 17.311980563235775,
+      "absolute_change_mg_L": -4.688019436764225,
+      "relative_change": -0.21309179258019206
+    },
+    {
+      "component_index": 49,
+      "component": "CC1=C(C(=C(C2=C1OC(CC2)(C)CCCC(C)CCCC(C)CCCC(C)C)C)OC(=O)C)C",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 7.0,
+      "optimized_concentration_mg_L": 5.373340178333037,
+      "absolute_change_mg_L": -1.626659821666963,
+      "relative_change": -0.23237997452385187
+    },
+    {
+      "component_index": 50,
+      "component": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5921520806949199,
+      "absolute_change_mg_L": -0.40784791930508013,
+      "relative_change": -0.40784791930508013
+    },
+    {
+      "component_index": 51,
+      "component": "CC/C=C\\C/C=C\\C/C=C\\CCCCCCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5919627331293089,
+      "absolute_change_mg_L": -0.4080372668706911,
+      "relative_change": -0.4080372668706911
+    },
+    {
+      "component_index": 52,
+      "component": "CCCCCCCCCCCCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5912546802504266,
+      "absolute_change_mg_L": -0.4087453197495734,
+      "relative_change": -0.4087453197495734
+    },
+    {
+      "component_index": 53,
+      "component": "CCCCCCCC/C=C\\CCCCCCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5923359375093,
+      "absolute_change_mg_L": -0.4076640624907,
+      "relative_change": -0.4076640624907
+    },
+    {
+      "component_index": 54,
+      "component": "CCCCCCCCCCCCCCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5918925153828218,
+      "absolute_change_mg_L": -0.40810748461717816,
+      "relative_change": -0.40810748461717816
+    },
+    {
+      "component_index": 55,
+      "component": "CCCCCC/C=C\\CCCCCCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5917617223722496,
+      "absolute_change_mg_L": -0.40823827762775045,
+      "relative_change": -0.40823827762775045
+    },
+    {
+      "component_index": 56,
+      "component": "CCCCCCCCCCCCCCCCCC(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5924703206614705,
+      "absolute_change_mg_L": -0.40752967933852946,
+      "relative_change": -0.40752967933852946
+    },
+    {
+      "component_index": 57,
+      "component": "CC1CO1.C1CO1",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 9000.0,
+      "optimized_concentration_mg_L": 8005.244106278792,
+      "absolute_change_mg_L": -994.7558937212079,
+      "relative_change": -0.11052843263568977
+    },
+    {
+      "component_index": 58,
+      "component": "C(C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 7.5,
+      "optimized_concentration_mg_L": 5.725146316352658,
+      "absolute_change_mg_L": -1.7748536836473416,
+      "relative_change": -0.23664715781964554
+    },
+    {
+      "component_index": 59,
+      "component": "C[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 8.9,
+      "optimized_concentration_mg_L": 6.834468835275287,
+      "absolute_change_mg_L": -2.065531164724713,
+      "relative_change": -0.23208215333985538
+    },
+    {
+      "component_index": 60,
+      "component": "C([C@@H](C(=O)O)N)C(=O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 13.2,
+      "optimized_concentration_mg_L": 10.244578794237874,
+      "absolute_change_mg_L": -2.955421205762125,
+      "relative_change": -0.22389554589107008
+    },
+    {
+      "component_index": 61,
+      "component": "C([C@@H](C(=O)O)N)C(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 13.3,
+      "optimized_concentration_mg_L": 10.320162139504165,
+      "absolute_change_mg_L": -2.979837860495836,
+      "relative_change": -0.22404795943577716
+    },
+    {
+      "component_index": 62,
+      "component": "C(CC(=O)O)[C@@H](C(=O)O)N",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 14.7,
+      "optimized_concentration_mg_L": 11.433859254710793,
+      "absolute_change_mg_L": -3.2661407452892064,
+      "relative_change": -0.22218644525776915
+    },
+    {
+      "component_index": 63,
+      "component": "C1C[C@H](NC1)C(=O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 11.5,
+      "optimized_concentration_mg_L": 8.908481968371621,
+      "absolute_change_mg_L": -2.591518031628379,
+      "relative_change": -0.22534939405464163
+    },
+    {
+      "component_index": 64,
+      "component": "C([C@@H](C(=O)O)N)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 10.5,
+      "optimized_concentration_mg_L": 8.10650707168847,
+      "absolute_change_mg_L": -2.393492928311529,
+      "relative_change": -0.22795170745824087
+    },
+    {
+      "component_index": 65,
+      "component": "Cl[Cr](Cl)Cl",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5891942227366425,
+      "absolute_change_mg_L": -0.41080577726335754,
+      "relative_change": -0.41080577726335754
+    },
+    {
+      "component_index": 66,
+      "component": "[O-]S(=O)(=O)[O-].[Ni+2]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5869094511118698,
+      "absolute_change_mg_L": -0.41309054888813024,
+      "relative_change": -0.41309054888813024
+    },
+    {
+      "component_index": 67,
+      "component": "[O-][Se](=O)[O-].[Na+].[Na+]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5870971379345762,
+      "absolute_change_mg_L": -0.4129028620654238,
+      "relative_change": -0.4129028620654238
+    },
+    {
+      "component_index": 68,
+      "component": "[O-]S(=O)(=O)[O-].[Cu+2]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5868976712879004,
+      "absolute_change_mg_L": -0.4131023287120996,
+      "relative_change": -0.4131023287120996
+    },
+    {
+      "component_index": 69,
+      "component": "Cl[Sn]Cl",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5902536295407206,
+      "absolute_change_mg_L": -0.4097463704592794,
+      "relative_change": -0.4097463704592794
+    },
+    {
+      "component_index": 70,
+      "component": "C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O.[Fe+3]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5852992721823036,
+      "absolute_change_mg_L": -0.4147007278176964,
+      "relative_change": -0.4147007278176964
+    },
+    {
+      "component_index": 71,
+      "component": "[NH4+].[O-][V](=O)=O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.583589063001841,
+      "absolute_change_mg_L": -0.416410936998159,
+      "relative_change": -0.416410936998159
+    },
+    {
+      "component_index": 72,
+      "component": "[O-]S(=O)(=O)[O-].[Mn+2]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5867397396908725,
+      "absolute_change_mg_L": -0.41326026030912755,
+      "relative_change": -0.41326026030912755
+    },
+    {
+      "component_index": 73,
+      "component": "[O-]S(=O)(=O)[O-].[Zn+2]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5859731809927646,
+      "absolute_change_mg_L": -0.41402681900723537,
+      "relative_change": -0.41402681900723537
+    },
+    {
+      "component_index": 74,
+      "component": "[NH4+].[NH4+].[NH4+].[NH4+].[NH4+].[NH4+].O.O.O.O.[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[O-2].[Mo].[Mo].[Mo].[Mo].[Mo].[Mo].[Mo]",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 1.0,
+      "optimized_concentration_mg_L": 0.5858491737014275,
+      "absolute_change_mg_L": -0.41415082629857247,
+      "relative_change": -0.41415082629857247
+    },
+    {
+      "component_index": 75,
+      "component": "C[C@]12CCC(=O)C=C1CC[C@@H]3[C@@H]2[C@H](C[C@]4([C@H]3CC[C@@]4(C(=O)CO)O)C)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.05,
+      "optimized_concentration_mg_L": 0.0,
+      "absolute_change_mg_L": -0.05,
+      "relative_change": -1.0
+    },
+    {
+      "component_index": 76,
+      "component": "C([C@@H]([C@@H]1C(=C(C(=O)O1)OP(=O)(O)O)O)O)O",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 50.0,
+      "optimized_concentration_mg_L": 39.571059667806345,
+      "absolute_change_mg_L": -10.428940332193655,
+      "relative_change": -0.2085788066438731
+    },
+    {
+      "component_index": 77,
+      "component": "CC(=O)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CCC4=CC(=O)CC[C@]34C)C",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.005,
+      "optimized_concentration_mg_L": 0.0,
+      "absolute_change_mg_L": -0.005,
+      "relative_change": -1.0
+    },
+    {
+      "component_index": 78,
+      "component": "C(CCN)CN",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 10.0,
+      "optimized_concentration_mg_L": 7.718279286554644,
+      "absolute_change_mg_L": -2.281720713445356,
+      "relative_change": -0.2281720713445356
+    },
+    {
+      "component_index": 79,
+      "component": "C1=CC2=C(C=C1O)C(=CN2)CCN",
+      "component_source": "pubchem",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 2.0,
+      "optimized_concentration_mg_L": 1.3823002432529088,
+      "absolute_change_mg_L": -0.6176997567470912,
+      "relative_change": -0.3088498783735456
+    },
+    {
+      "component_index": 80,
+      "component": "P01133",
+      "component_source": "uniprot",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.01,
+      "optimized_concentration_mg_L": 0.0084429007915766,
+      "absolute_change_mg_L": -0.0015570992084233994,
+      "relative_change": -0.15570992084233992
+    },
+    {
+      "component_index": 81,
+      "component": "Q8TAT2",
+      "component_source": "uniprot",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.01,
+      "optimized_concentration_mg_L": 0.009639831031124906,
+      "absolute_change_mg_L": -0.000360168968875094,
+      "relative_change": -0.0360168968875094
+    },
+    {
+      "component_index": 82,
+      "component": "P04085",
+      "component_source": "uniprot",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.01,
+      "optimized_concentration_mg_L": 0.009352308742647792,
+      "absolute_change_mg_L": -0.0006476912573522078,
+      "relative_change": -0.06476912573522078
+    },
+    {
+      "component_index": 83,
+      "component": "P05019",
+      "component_source": "uniprot",
+      "unit": "mg/L",
+      "original_concentration_mg_L": 0.01,
+      "optimized_concentration_mg_L": 0.010226522445633249,
+      "absolute_change_mg_L": 0.0002265224456332489,
+      "relative_change": 0.02265224456332489
+    }
+  ]
+}
